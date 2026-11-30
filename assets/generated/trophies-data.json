@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:18:30.894Z",
+  "generatedAt": "2026-11-30T05:53:19.920Z",
   "trophies": [
     {
       "id": "multilanguage",
@@ -53,9 +53,9 @@
       "id": "commits",
       "title": "Commits",
       "subtitle": "Hyper Committer",
-      "detail": "473 points",
+      "detail": "463 points",
       "rank": "AA",
-      "progress": 0.9099999999999999,
+      "progress": 0.8766666666666667,
       "accent": "#30d158",
       "cups": 2,
       "tone": "green",
