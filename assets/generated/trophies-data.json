@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:51:45.135Z",
+  "generatedAt": "2026-12-03T23:27:39.560Z",
   "trophies": [
     {
       "id": "multilanguage",
@@ -65,9 +65,9 @@
       "id": "experience",
       "title": "Experience",
       "subtitle": "Experienced Dev",
-      "detail": "23 points",
+      "detail": "24 points",
       "rank": "AA",
-      "progress": 0.5,
+      "progress": 0.6,
       "accent": "#64d2ff",
       "cups": 2,
       "tone": "cyan",
