@@ -459,10 +459,10 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
     </g></svg>
       </g>
         <text x="55" y="105" text-anchor="middle" class="t-sub" data-field="subtitle">Super Star</text>
-        <text x="55" y="116" text-anchor="middle" class="t-detail" fill="#ffd60a" data-field="detail">128 points</text>
+        <text x="55" y="116" text-anchor="middle" class="t-detail" fill="#ffd60a" data-field="detail">129 points</text>
         <rect x="15" y="122" width="80" height="3.2" rx="1.5" fill="#1c1e24"/>
-        <rect x="15" y="122" width="22" height="3.2" rx="1.5" fill="url(#bar-3)">
-          <animate attributeName="width" from="0" to="22" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+        <rect x="15" y="122" width="23" height="3.2" rx="1.5" fill="url(#bar-3)">
+          <animate attributeName="width" from="0" to="23" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
         </rect>
       </g>
 

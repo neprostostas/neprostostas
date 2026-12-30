@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:44:05.678Z",
+  "generatedAt": "2026-12-30T04:44:20.509Z",
   "trophies": [
     {
       "id": "multilanguage",
@@ -41,9 +41,9 @@
       "id": "stars",
       "title": "Stars",
       "subtitle": "Super Star",
-      "detail": "128 points",
+      "detail": "129 points",
       "rank": "AAA",
-      "progress": 0.28,
+      "progress": 0.29,
       "accent": "#ffd60a",
       "cups": 3,
       "tone": "gold",
